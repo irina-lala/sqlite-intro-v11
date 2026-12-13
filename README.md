@@ -23,3 +23,5 @@ python3 main.py
 6. ORDER BY value DESC
 7. UPDATE value по id = 2 (18 -> 25)
 8. DELETE по id = 6
+
+Проверено: программа запускается без ошибок.
